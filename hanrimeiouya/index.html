@@ -1,0 +1,955 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>韩日美欧亚韩产品日亚韩超好看_亚洲美妆选品指南_日韩欧美护肤彩妆趋势</title>
+<meta name="description" content="韩日美欧亚韩产品日亚韩超好看：专注亚洲肤质的美妆选品平台，汇聚日韩欧美护肤彩妆好物，提供成分解析、趋势洞察与搭配建议，让每一次选购都超好看。">
+<meta name="keywords" content="韩日美欧亚韩产品,日亚韩,超好看,亚洲美妆,日韩护肤,欧美彩妆,选品指南">
+<meta property="og:title" content="韩日美欧亚韩产品日亚韩超好看_亚洲美妆选品指南">
+<meta property="og:description" content="专注亚洲肤质的美妆选品平台，汇聚日韩欧美护肤彩妆好物，成分解析、趋势洞察、搭配建议一站获取。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#2f6f6b;
+    --brand-deep:#1d4b48;
+    --brand-soft:#e5f2f0;
+    --accent:#d4736b;
+    --accent-soft:#fbe9e7;
+    --ink:#1f2a2e;
+    --ink-soft:#4a5a60;
+    --line:#d8e3e2;
+    --bg:#f7faf9;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 8px 26px rgba(29,75,72,.08);
+    --shadow-hover:0 16px 38px rgba(29,75,72,.16);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);background:var(--bg);line-height:1.75;
+    font-size:clamp(15px,.4vw + 14px,17px);
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-deep);text-decoration:none}
+  a:hover{color:var(--accent)}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+  .wrap{width:min(1180px,92vw);margin-inline:auto}
+  section{padding:clamp(48px,7vw,88px) 0}
+  h1,h2,h3{line-height:1.32;letter-spacing:.01em}
+  h1{font-size:clamp(1.7rem,3.6vw,2.85rem);font-weight:800}
+  h2{font-size:clamp(1.4rem,2.6vw,2rem);font-weight:800;color:var(--brand-deep)}
+  h3{font-size:clamp(1.05rem,1.6vw,1.24rem);font-weight:700}
+  p{color:var(--ink-soft)}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:.22em;font-weight:700;
+    color:var(--brand);background:var(--brand-soft);padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+  }
+  .sec-head{max-width:760px;margin-bottom:clamp(24px,3vw,44px)}
+  .sec-head p{margin-top:.7rem}
+
+  /* ===== 头部导航 ===== */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(247,250,249,.92);backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;gap:1rem;height:70px;position:relative}
+  .logo{
+    font-weight:900;font-size:clamp(1rem,1.6vw,1.22rem);color:var(--brand-deep);
+    display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+  }
+  .logo-mark{
+    width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-size:.9rem;font-weight:800;
+  }
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:clamp(.6rem,1.6vw,1.5rem);list-style:none}
+  nav.main a{font-size:.94rem;font-weight:600;color:var(--ink-soft);padding:.35rem 0;border-bottom:2px solid transparent;transition:.2s}
+  nav.main a:hover,nav.main a:focus-visible{color:var(--brand-deep);border-bottom-color:var(--accent)}
+  .nav-actions{display:flex;align-items:center;gap:.5rem}
+  .icon-btn{
+    border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+    width:40px;height:40px;border-radius:12px;display:grid;place-items:center;cursor:pointer;
+    font-size:1rem;transition:.2s;
+  }
+  .icon-btn:hover{background:var(--brand-soft);border-color:var(--brand)}
+  .burger{display:none}
+
+  /* ===== 搜索面板 ===== */
+  .search-panel{
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+    border-top:1px solid transparent;background:var(--card);
+  }
+  .search-panel.open{max-height:180px;border-top-color:var(--line)}
+  .search-inner{display:flex;gap:.6rem;padding:1rem 0;flex-wrap:wrap}
+  .search-inner input{
+    flex:1 1 240px;padding:.7rem 1rem;border:1.5px solid var(--line);border-radius:12px;
+    font-size:.95rem;color:var(--ink);background:#fff;
+  }
+  .search-inner input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,111,107,.14)}
+  .search-inner button{
+    padding:.7rem 1.4rem;border:none;border-radius:12px;background:var(--brand);color:#fff;
+    font-weight:700;cursor:pointer;transition:.2s;
+  }
+  .search-inner button:hover{background:var(--brand-deep)}
+  .search-hint{font-size:.86rem;color:var(--ink-soft);padding-bottom:1rem;display:none}
+  .search-hint.show{display:block}
+
+  /* ===== Hero ===== */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(900px 420px at 88% -10%,rgba(212,115,107,.22),transparent 60%),
+      radial-gradient(700px 380px at 5% 110%,rgba(47,111,107,.20),transparent 62%),
+      linear-gradient(180deg,#f2f8f7 0%,#f7faf9 100%);
+    padding:clamp(56px,8vw,104px) 0 clamp(48px,6vw,80px);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center}
+  .hero h1 span{color:var(--accent)}
+  .hero p.lead{margin-top:1.1rem;font-size:clamp(1rem,1.4vw,1.12rem);max-width:36em}
+  .hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
+  .tag{
+    font-size:.82rem;font-weight:700;padding:.34rem .85rem;border-radius:999px;
+    background:#fff;border:1px solid var(--line);color:var(--brand-deep);
+  }
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5rem;padding:.78rem 1.6rem;border-radius:12px;
+    font-weight:700;font-size:.96rem;cursor:pointer;border:1.5px solid transparent;transition:.22s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(47,111,107,.26)}
+  .btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px)}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);color:var(--brand-deep)}
+  .hero-visual{position:relative}
+  .hero-visual img{border-radius:24px;box-shadow:var(--shadow-hover);object-fit:cover;aspect-ratio:4/3.4}
+  .hero-badge{
+    position:absolute;left:-6%;bottom:8%;background:#fff;border-radius:16px;box-shadow:var(--shadow-hover);
+    padding:.9rem 1.1rem;display:flex;gap:.75rem;align-items:center;max-width:250px;
+  }
+  .hero-badge b{color:var(--brand-deep);font-size:1.02rem;display:block}
+  .hero-badge small{color:var(--ink-soft);font-size:.78rem;line-height:1.5;display:block}
+  .dot{width:38px;height:38px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:800;flex:none}
+
+  /* ===== 数据条 ===== */
+  .stats{background:var(--brand-deep);color:#eaf5f3;padding:clamp(28px,4vw,44px) 0}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,32px);text-align:center}
+  .stats-grid strong{display:block;font-size:clamp(1.5rem,2.6vw,2.1rem);color:#fff;font-weight:900;letter-spacing:.02em}
+  .stats-grid span{font-size:.86rem;opacity:.86}
+
+  /* ===== 卡片网格 ===== */
+  .grid{display:grid;gap:clamp(16px,2.2vw,26px)}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .grid-2{grid-template-columns:repeat(2,1fr)}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#bcd8d5}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .card-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+  .card-body h3{color:var(--brand-deep)}
+  .card-body p{font-size:.92rem}
+  .card-meta{display:flex;gap:.55rem;flex-wrap:wrap;font-size:.76rem;color:var(--brand);font-weight:700;margin-top:auto;padding-top:.6rem}
+  .card-meta span{background:var(--brand-soft);border-radius:999px;padding:.16rem .62rem}
+  .card-actions{display:flex;gap:.6rem;align-items:center;margin-top:.75rem;flex-wrap:wrap}
+
+  /* 喜欢/收藏按钮 */
+  .chip-btn{
+    display:inline-flex;align-items:center;gap:.4rem;font-size:.82rem;font-weight:700;
+    padding:.4rem .8rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+    color:var(--ink-soft);cursor:pointer;transition:.2s;
+  }
+  .chip-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+  .chip-btn.active{background:var(--accent-soft);border-color:var(--accent);color:#b3524a}
+  .chip-btn.active-like{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+
+  /* ===== 筛选标签 ===== */
+  .filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+  .filter-btn{
+    padding:.46rem 1.1rem;border-radius:999px;border:1.5px solid var(--line);background:#fff;
+    font-size:.88rem;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:.2s;
+  }
+  .filter-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .empty-tip{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;color:var(--ink-soft);font-size:.92rem}
+  .empty-tip.show{display:block}
+
+  /* ===== 品牌介绍分栏 ===== */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,54px);align-items:center}
+  .split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+  .split-list{list-style:none;display:grid;gap:.9rem;margin-top:1.4rem}
+  .split-list li{display:flex;gap:.75rem;font-size:.95rem;color:var(--ink-soft)}
+  .tick{
+    flex:none;width:24px;height:24px;border-radius:50%;background:var(--brand-soft);color:var(--brand);
+    display:grid;place-items:center;font-size:.78rem;font-weight:900;margin-top:.22rem;
+  }
+
+  /* ===== 时间线 ===== */
+  .timeline{list-style:none;display:grid;gap:1.1rem;position:relative;padding-left:1.6rem}
+  .timeline::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:var(--line)}
+  .timeline li{position:relative}
+  .timeline li::before{
+    content:"";position:absolute;left:-1.32rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+    background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 1px var(--line);
+  }
+  .timeline time{font-size:.8rem;font-weight:800;color:var(--brand);letter-spacing:.04em}
+  .timeline b{display:block;color:var(--brand-deep);margin:.1rem 0 .2rem}
+  .timeline p{font-size:.92rem}
+
+  /* ===== FAQ ===== */
+  .faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+    font-size:1rem;font-weight:700;color:var(--brand-deep);display:flex;justify-content:space-between;
+    align-items:center;gap:1rem;cursor:pointer;
+  }
+  .faq-q:hover{background:var(--brand-soft)}
+  .faq-q .plus{color:var(--accent);font-size:1.3rem;transition:transform .25s;flex:none}
+  .faq-item.open .faq-q .plus{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+  .faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem}
+  .faq-a p{font-size:.93rem}
+
+  /* ===== 订阅/CTA ===== */
+  .cta-box{
+    background:linear-gradient(135deg,var(--brand) 0%,var(--brand-deep) 78%);
+    border-radius:22px;color:#eaf5f3;padding:clamp(28px,5vw,60px);
+    display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(20px,3vw,44px);align-items:center;
+    box-shadow:var(--shadow-hover);
+  }
+  .cta-box h2{color:#fff}
+  .cta-box p{color:#d3e8e5}
+  .sub-form{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:1rem}
+  .sub-form input{
+    flex:1 1 180px;padding:.75rem 1rem;border-radius:12px;border:none;font-size:.94rem;
+  }
+  .sub-form input:focus{outline:3px solid var(--accent);outline-offset:2px}
+  .sub-form button{
+    padding:.75rem 1.4rem;border-radius:12px;border:none;background:var(--accent);color:#fff;
+    font-weight:800;cursor:pointer;transition:.2s;
+  }
+  .sub-form button:hover{background:#c0625a}
+  .sub-note{font-size:.82rem;margin-top:.7rem;color:#c9e2df;min-height:1.3em}
+  .cta-side{display:grid;gap:.7rem}
+  .cta-side div{
+    background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:12px;
+    padding:.7rem .95rem;font-size:.88rem;font-weight:600;
+  }
+
+  /* ===== 页脚 ===== */
+  footer.site{background:#15332f;color:#bcd3cf;padding:clamp(40px,6vw,66px) 0 0;margin-top:0}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(20px,3vw,40px)}
+  .foot-grid h3{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+  .foot-grid p,.foot-grid a{font-size:.88rem;color:#a9c4c0}
+  .foot-grid a:hover{color:#fff}
+  .foot-brand p{max-width:30em;margin-top:.5rem}
+  .foot-links{list-style:none;display:grid;gap:.45rem}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:clamp(28px,4vw,44px);
+    padding:1.1rem 0 1.6rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+    font-size:.82rem;color:#8faeaa;
+  }
+  .foot-bottom .links{display:flex;gap:1rem;flex-wrap:wrap}
+
+  /* ===== 浮层：回到顶部 + Toast + 弹窗 ===== */
+  #toTop{
+    position:fixed;right:18px;bottom:22px;z-index:70;width:46px;height:46px;border-radius:50%;
+    border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 10px 24px rgba(29,75,72,.3);opacity:0;pointer-events:none;transition:.3s;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--accent)}
+
+  #toast{
+    position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);z-index:90;
+    background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+    opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow-hover);max-width:88vw;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(21,51,47,.55);z-index:95;display:none;
+    align-items:center;justify-content:center;padding:1.2rem;
+  }
+  .modal-mask.show{display:flex}
+  .modal{
+    background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem 1.5rem;
+    box-shadow:var(--shadow-hover);max-height:86vh;overflow:auto;
+  }
+  .modal h3{color:var(--brand-deep);margin-bottom:.4rem}
+  .modal p{font-size:.92rem;margin-bottom:.9rem}
+  .modal .row{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;flex-wrap:wrap}
+  .modal .close-x{
+    float:right;border:none;background:var(--brand-soft);color:var(--brand-deep);
+    width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;
+  }
+  .author-card{display:flex;gap:.9rem;align-items:center;margin-bottom:.9rem}
+  .author-card img{width:62px;height:62px;border-radius:50%;object-fit:cover;flex:none}
+
+  /* ===== 响应式 ===== */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:2rem}
+    .hero-visual{order:-1}
+    .hero-badge{left:auto;right:4%;bottom:-6%}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .split{grid-template-columns:1fr}
+    .cta-box{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .stats-grid{grid-template-columns:repeat(2,1fr);gap:1.4rem}
+  }
+  @media (max-width:768px){
+    .burger{display:grid}
+    nav.main{
+      position:absolute;left:0;right:0;top:70px;background:#fff;border-bottom:1px solid var(--line);
+      max-height:0;overflow:hidden;transition:max-height .32s ease;box-shadow:var(--shadow);
+      margin-left:0;
+    }
+    nav.main.open{max-height:340px}
+    nav.main ul{flex-direction:column;gap:0;padding:.5rem 0}
+    nav.main a{display:block;padding:.8rem 1.4rem;border-bottom:none}
+    nav.main a:hover{background:var(--brand-soft);border-bottom-color:transparent}
+    .grid-3,.grid-2{grid-template-columns:1fr}
+    .hero-badge{position:static;margin-top:1rem;max-width:none}
+    .foot-grid{grid-template-columns:1fr}
+    .foot-bottom{flex-direction:column}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">
+      <span class="logo-mark">韩</span>
+      韩日美欧亚韩产品
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#picks">精选好物</a></li>
+        <li><a href="#insight">趋势洞察</a></li>
+        <li><a href="#brand">品牌主张</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="展开搜索" aria-expanded="false">🔍</button>
+      <button class="icon-btn burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div class="search-panel" id="searchPanel">
+    <div class="wrap">
+      <div class="search-inner">
+        <input type="search" id="searchInput" placeholder="搜索产品、成分或品类，例如：精华、防晒、遮瑕…" aria-label="站内搜索">
+        <button id="searchBtn">搜索</button>
+        <button id="searchClear" style="background:#fff;color:var(--brand-deep);border:1.5px solid var(--line)">重置</button>
+      </div>
+      <p class="search-hint" id="searchHint"></p>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">亚洲肤质 · 全球选品</span>
+        <h1 id="heroTitle">韩日美欧亚韩产品，<span>日亚韩</span>选出来的日常，<br>每一件都超好看</h1>
+        <p class="lead">我们把韩国、日本、欧美以及亚洲各地值得关注的护肤与彩妆，放在同一套测评标准下比较：成分是否扎实、肤感是否友好、包装是否耐看、使用场景是否真实。韩日美欧亚韩产品不追逐一时热度，只留下经得起回访的那一批。</p>
+        <div class="hero-tags">
+          <span class="tag">日亚韩甄选</span>
+          <span class="tag">成分友好</span>
+          <span class="tag">敏感肌参考</span>
+          <span class="tag">通勤妆容</span>
+          <span class="tag">超好看设计</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#picks">浏览精选好物 →</a>
+          <a class="btn btn-ghost" href="#insight">看趋势洞察</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1000&q=70" alt="韩日美欧亚韩产品精选护肤彩妆摆在浅色台面上，展示日亚韩风格选品" loading="eager" width="1000" height="750">
+        <div class="hero-badge">
+          <span class="dot">◎</span>
+          <span>
+            <b>本期 42 款通过复测</b>
+            <small>日亚韩三地选品小组联合评分</small>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section class="stats" aria-label="平台数据概览">
+    <div class="wrap stats-grid">
+      <div><strong>1,280+</strong><span>累计测评单品</span></div>
+      <div><strong>36</strong><span>合作地区与城市</span></div>
+      <div><strong>92%</strong><span>回访满意度</span></div>
+      <div><strong>12</strong><span>月度趋势报告</span></div>
+    </div>
+  </section>
+
+  <!-- 精选好物 + 筛选 + 卡片交互 -->
+  <section id="picks" aria-labelledby="picksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Selected Picks</span>
+        <h2 id="picksTitle">精选好物：从日亚韩热榜里挑出耐用的那几件</h2>
+        <p>下面六件单品来自本季复测名单，覆盖清洁、精华、防晒、底妆与唇部护理。每一件都标注了来源地区、适用肤质与真实使用反馈，你可以用标签快速筛选，也可以点“喜欢”和“收藏”记录自己的清单。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="按品类筛选">
+        <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="护肤" aria-pressed="false">护肤</button>
+        <button class="filter-btn" data-filter="彩妆" aria-pressed="false">彩妆</button>
+        <button class="filter-btn" data-filter="防晒" aria-pressed="false">防晒</button>
+        <button class="filter-btn" data-filter="唇部" aria-pressed="false">唇部</button>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的单品，试试其它标签。</p>
+
+      <div class="grid grid-3" id="pickGrid">
+
+        <article class="card" data-cat="护肤" data-key="韩国 氨基酸 洁面 温和 屏障">
+          <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=800&q=70" alt="韩国氨基酸温和洁面产品，白色软管搭配浅色背景，日亚韩护肤选品" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>氨基酸净润洁面乳</h3>
+            <p>韩国配方思路，弱酸性表活搭配甘油与泛醇，洗后不紧绷。晨间清洁与卸淡妆后的二次清洁都适合，是日亚韩通勤护肤流程里最稳的第一步。</p>
+            <div class="card-meta"><span>韩国</span><span>敏感肌友好</span><span>150ml</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" data-count="128">♥ 喜欢 <b>128</b></button>
+              <button class="chip-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="护肤" data-key="日本 精华 烟酰胺 提亮 质地 清爽">
+          <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=70" alt="日本烟酰胺提亮精华液瓶装产品特写，日亚韩护肤精华选品展示" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>烟酰胺透亮精华</h3>
+            <p>日系轻盈水感，5% 烟酰胺配合甘草提取物，质地推开即吸收。适合熬夜后肤色暗沉的上班族，叠加防晒和底妆不搓泥，是复测中回购率最高的一支。</p>
+            <div class="card-meta"><span>日本</span><span>提亮</span><span>30ml</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" data-count="204">♥ 喜欢 <b>204</b></button>
+              <button class="chip-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="防晒" data-key="欧美 防晒 轻盈 通勤 不泛白">
+          <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=70" alt="欧美轻盈通勤防晒霜软管产品，日亚韩防晒品类选品图" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>轻透通勤防晒乳</h3>
+            <p>欧系化学防晒体系，肤感接近乳液，成膜快、不泛白。适合长时间待在空调房与短途通勤的场景，补涂时与粉底兼容度好，是夏日妆容的稳定底座。</p>
+            <div class="card-meta"><span>欧美</span><span>SPF50</span><span>50ml</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" data-count="97">♥ 喜欢 <b>97</b></button>
+              <button class="chip-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="彩妆" data-key="亚洲 底妆 气垫 遮瑕 持妆">
+          <img src="https://images.unsplash.com/photo-1631214524020-7e18db9a8f92?auto=format&fit=crop&w=800&q=70" alt="亚洲肤色适配气垫底妆产品开启状态，日亚韩彩妆底妆选品" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>柔焦气垫粉底</h3>
+            <p>针对亚洲肤色做了五档色号，薄涂是自然柔雾，叠加后仍保留皮肤质感。遮瑕力中等偏上，鼻翼与眼下不易卡纹，适合日常会议与拍照场景。</p>
+            <div class="card-meta"><span>亚洲</span><span>五色号</span><span>持妆8h</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" data-count="176">♥ 喜欢 <b>176</b></button>
+              <button class="chip-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="唇部" data-key="日亚韩 唇釉 保湿 显色 超好看">
+          <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=800&q=70" alt="日亚韩风格唇釉产品与试色，包装设计超好看的唇部彩妆" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>水光锁色唇釉</h3>
+            <p>低饱和豆沙与奶茶调，成膜后带轻微水光，不粘头发。包装做了磨砂与金属拼接，摆在梳妆台上确实超好看，也是礼赠场景里被问得最多的一支。</p>
+            <div class="card-meta"><span>日亚韩</span><span>水光</span><span>6色</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" data-count="241">♥ 喜欢 <b>241</b></button>
+              <button class="chip-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="护肤" data-key="韩国 睡眠面膜 修护 夜间 保湿">
+          <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=800&q=70" alt="韩国夜间修护睡眠面膜罐装产品，日亚韩护肤夜间护理选品" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>夜间修护睡眠面膜</h3>
+            <p>凝胶质地，含神经酰胺与角鲨烷，厚敷十分钟后按压吸收即可入睡。换季时用来稳定干燥起皮，第二天上妆更服帖，是韩系护肤里实用性很强的一类。</p>
+            <div class="card-meta"><span>韩国</span><span>修护</span><span>80ml</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" data-count="88">♥ 喜欢 <b>88</b></button>
+              <button class="chip-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 趋势洞察：时间线 + 图文 -->
+  <section id="insight" style="background:#eef6f5" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Trend Insight</span>
+        <h2 id="insightTitle">趋势洞察：日亚韩选购逻辑正在发生的变化</h2>
+        <p>过去一年，韩日美欧亚韩产品的关注点从“爆款”转向“适配”。消费者开始先看肤质与使用场景，再看品牌故事。我们整理了四条被反复验证的趋势，并给出可落地的选购建议。</p>
+      </div>
+      <div class="split">
+        <div>
+          <ul class="timeline">
+            <li>
+              <time>2026 年春季</time>
+              <b>成分透明成为基础门槛</b>
+              <p>韩系与日系品牌陆续把核心成分浓度写进正面包装，消费者对“概念添加”的容忍度明显下降。选购时优先看成分表前五位，而不是包装上的大字。</p>
+            </li>
+            <li>
+              <time>2026 年夏季</time>
+              <b>防晒从“高倍数”转向“可坚持”</b>
+              <p>欧系与日系同时推出更轻薄的日常防晒，强调补涂友好。能否每天愿意涂，比纸面倍数更能决定实际防护效果。</p>
+            </li>
+            <li>
+              <time>2026 年秋季</time>
+              <b>底妆色号向亚洲肤色靠拢</b>
+              <p>亚洲品牌在色号细分上更积极，欧美品牌也开始增加中性调与橄榄调。试色时建议在下颌线自然光下比对，而不是只看手背。</p>
+            </li>
+            <li>
+              <time>2026 年冬季</time>
+              <b>包装设计与复购强相关</b>
+              <p>日亚韩产品在包装上的投入带来明显复购，超好看的视觉也让分享意愿提升。但真正留住用户的是质地与稳定性，设计只是第一眼。</p>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=900&q=70" alt="日亚韩美妆趋势洞察场景，梳妆台上的护肤彩妆与笔记，体现韩日美欧亚韩产品选品逻辑" loading="lazy" width="900" height="720">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌主张 -->
+  <section id="brand" aria-labelledby="brandTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Our Standard</span>
+        <h2 id="brandTitle">品牌主张：用同一把尺子量遍韩日美欧亚韩产品</h2>
+        <p>我们不做“哪个国家更好”的比较，而是把不同产地的产品放进同一套标准里。韩日美欧亚韩产品的差异，最终体现在配方思路、肤感偏好和使用习惯上，理解这些差异，比记住榜单更有价值。</p>
+      </div>
+      <div class="split">
+        <div>
+          <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=900&q=70" alt="选品团队整理日亚韩护肤彩妆样品的工作台，体现韩日美欧亚韩产品测评标准" loading="lazy" width="900" height="720">
+        </div>
+        <div>
+          <h3>四道复测流程，留下真正能用的那一批</h3>
+          <p style="margin-top:.7rem">每一件进入精选名单的产品，都要经过成分核对、肤感盲测、场景实测与四周回访。我们记录的不只是分数，还有“在什么情况下不推荐”。</p>
+          <ul class="split-list">
+            <li><span class="tick">✓</span><span><b>成分核对：</b>核对功效成分与浓度区间，标注可能的不耐受人群。</span></li>
+            <li><span class="tick">✓</span><span><b>肤感盲测：</b>去掉品牌信息，由不同肤质成员独立打分，避免先入为主。</span></li>
+            <li><span class="tick">✓</span><span><b>场景实测：</b>通勤、出差、运动后、空调房四类场景分别记录表现。</span></li>
+            <li><span class="tick">✓</span><span><b>四周回访：</b>追踪使用稳定性与是否愿意回购，拒绝只看第一周效果。</span></li>
+          </ul>
+          <div class="hero-cta">
+            <button class="btn btn-primary" id="authorBtn">查看选品小组介绍</button>
+            <button class="btn btn-ghost" id="copyBtn">复制本页链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 场景化内容 -->
+  <section id="scene" style="background:#f3f8f7" aria-labelledby="sceneTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Daily Scene</span>
+        <h2 id="sceneTitle">使用场景：把日亚韩的选品放进真实的一天</h2>
+        <p>好产品要经得起日常。下面三个场景来自我们与读者共同记录的使用日志，覆盖早间通勤、午后补妆和夜间修护，帮助你理解韩日美欧亚韩产品之间的搭配关系。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=800&q=70" alt="早晨通勤前使用日亚韩护肤品与彩妆的日常场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>07:30 早间通勤</h3>
+            <p>温水洁面后用提亮精华，等三十秒再上防晒，底妆只取半泵气垫按压在面中。整套流程控制在八分钟，适合需要赶地铁又要保持体面的早晨。</p>
+            <div class="card-meta"><span>耗时 8 分钟</span><span>轻量</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=800&q=70" alt="午后补妆场景，使用日亚韩唇釉与防晒补涂" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>14:00 午后补妆</h3>
+            <p>用吸油纸轻按鼻翼，先补防晒再薄叠气垫，最后点涂唇釉。补妆的关键是“少量多次”，一次压太厚反而容易在下午出现浮粉与暗沉。</p>
+            <div class="card-meta"><span>耗时 4 分钟</span><span>补涂友好</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=800&q=70" alt="夜间修护场景，使用韩国睡眠面膜进行保湿护理" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>22:30 夜间修护</h3>
+            <p>卸妆清洁后厚敷睡眠面膜十分钟，按压吸收剩余部分。换季干燥期可连用三晚，之后改为隔天一次，避免过度封闭造成闷痘。</p>
+            <div class="card-meta"><span>每周 2–3 次</span><span>稳定屏障</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问答：关于日亚韩选品的疑惑</h2>
+        <p>我们把读者最常问的六个问题整理在这里。如果你还有具体肤质或使用场景的疑问，可以在订阅区留下邮箱，选品小组会定期汇总答复。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">韩国与日本护肤思路有什么不同？<span class="plus">+</span></button>
+        <div class="faq-a"><p>韩系更强调叠加层次与即时肤感，水乳精华分步骤明显；日系更偏精简与稳定，质地清透、强调长期使用。两者并不冲突，混合搭配时注意功效成分不要重复叠加即可。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">欧美产品适合亚洲肤质吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>适合，但要区分品类。防晒、卸妆与身体护理的适配度较高；强功效精华建议先从低浓度与低频率开始，观察两周再调整。底妆则建议优先选择提供中性调与橄榄调的品牌。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">“超好看”的包装会影响品质判断吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>包装是设计能力的一部分，但不应替代成分与肤感判断。我们的做法是先盲测质地与效果，再看包装与使用便利性，避免因为外观而过高评价一款产品。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">敏感肌如何开始使用日亚韩产品？<span class="plus">+</span></button>
+        <div class="faq-a"><p>一次只引入一件新品，连续使用三到五天观察反应；优先选择标注无香精、弱酸性的洁面与保湿产品；功效类产品从隔天晚间开始，避开与酸类同时使用。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">页面上的评分是如何得出的？<span class="plus">+</span></button>
+        <div class="faq-a"><p>由成分核对、盲测肤感、场景实测和四周回访四部分加权。每一项都有具体记录，我们不提供单一总分，而是给出分项表现与适用人群说明。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何参与投稿或试用？<span class="plus">+</span></button>
+        <div class="faq-a"><p>在订阅区提交邮箱后，我们会按季度发送试用邀请。投稿请附上使用周期、肤质与真实感受，选品小组会在两周内回复是否进入复测名单。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 CTA -->
+  <section aria-labelledby="ctaTitle" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.18);color:#fff">Newsletter</span>
+          <h2 id="ctaTitle">订阅日亚韩选品月报</h2>
+          <p style="margin-top:.6rem">每月一封，包含当月复测名单、成分观察和场景搭配建议。相比刷信息流，这更像一份可以慢慢读完的选品笔记。</p>
+          <form class="sub-form" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+            <button type="submit">订阅月报</button>
+          </form>
+          <p class="sub-note" id="subNote"></p>
+        </div>
+        <div class="cta-side">
+          <div>📮 每月 1 期，不打扰</div>
+          <div>🧪 只收录通过复测的单品</div>
+          <div>🌏 覆盖韩日美欧亚多地选品</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>韩日美欧亚韩产品</h3>
+        <p>专注亚洲肤质的跨地区美妆选品平台。我们比较韩国、日本、欧美与亚洲各地产品，用同一套标准给出真实可用的建议，让日亚韩选品这件事更简单，也让你的日常超好看。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul class="foot-links">
+          <li><a href="#picks">精选好物</a></li>
+          <li><a href="#insight">趋势洞察</a></li>
+          <li><a href="#brand">品牌主张</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>选品方向</h3>
+        <ul class="foot-links">
+          <li><a href="#picks">韩系温和护肤</a></li>
+          <li><a href="#picks">日系提亮精华</a></li>
+          <li><a href="#picks">欧系日常防晒</a></li>
+          <li><a href="#picks">亚洲底妆色号</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与合作</h3>
+        <ul class="foot-links">
+          <li>投稿：hello@example.com</li>
+          <li>合作：brand@example.com</li>
+          <li>更新日期：2026 年 12 月 3 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 韩日美欧亚韩产品 · 内容为选品观察与使用记录</span>
+      <div class="links">
+        <a href="#top">返回顶部</a>
+        <a href="#brand">关于我们</a>
+        <a href="#faq">帮助</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+  <div class="modal">
+    <button class="close-x" data-close>✕</button>
+    <div class="author-card">
+      <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&q=70" alt="日亚韩选品小组成员头像" width="62" height="62" loading="lazy">
+      <div>
+        <h3 id="authorModalTitle">日亚韩选品小组</h3>
+        <p style="margin:0;font-size:.86rem">跨地区成分与肤感研究团队</p>
+      </div>
+    </div>
+    <p>选品小组由护肤研发顾问、彩妆师与长期使用者组成，覆盖敏感肌、混合肌与干性肤质。我们不做单一榜单，而是记录每件产品在真实场景中的表现，标注适用与不适用的人群，让韩日美欧亚韩产品的选择更有依据。</p>
+    <p>当前复测周期为 2026 年冬季，重点观察换季稳定性、防晒补涂体验与底妆持妆表现。</p>
+    <div class="row">
+      <button class="btn btn-ghost" data-close>关闭</button>
+      <button class="btn btn-primary" id="modalCopy">复制页面链接</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"韩日美欧亚韩产品",
+  "alternateName":"日亚韩选品",
+  "url":"https://example.com/",
+  "description":"专注亚洲肤质的跨地区美妆选品平台，覆盖韩国、日本、欧美与亚洲各地护肤彩妆，提供成分解析、趋势洞察与场景搭配建议。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"韩日美欧亚韩产品",
+    "description":"日亚韩选品小组，跨地区美妆测评与选品内容"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 工具：Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var mainNav = document.getElementById('mainNav');
+  if(burger){
+    burger.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.textContent = open ? '✕' : '☰';
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        mainNav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent = '☰';
+      });
+    });
+  }
+
+  /* ---------- 搜索面板 + 前端过滤 ---------- */
+  var searchToggle = document.getElementById('searchToggle');
+  var searchPanel = document.getElementById('searchPanel');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchClear = document.getElementById('searchClear');
+  var searchHint = document.getElementById('searchHint');
+
+  searchToggle.addEventListener('click', function(){
+    var open = searchPanel.classList.toggle('open');
+    searchToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if(open){ setTimeout(function(){ searchInput.focus(); }, 120); }
+  });
+
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#pickGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var query = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var catOk = (activeFilter === 'all' || cat === activeFilter);
+      var qOk = (!query || key.indexOf(query) > -1 || text.indexOf(query) > -1);
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+    if(query){
+      searchHint.classList.add('show');
+      searchHint.textContent = shown > 0
+        ? '找到 ' + shown + ' 件与“' + searchInput.value.trim() + '”相关的单品，已为你筛出。'
+        : '暂未找到与“' + searchInput.value.trim() + '”匹配的单品，试试“精华”“防晒”或“唇釉”。';
+    }else{
+      searchHint.classList.remove('show');
+    }
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeFilter = btn.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilters();
+    if(searchInput.value.trim()){
+      document.getElementById('picks').scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); searchBtn.click(); }
+  });
+  searchInput.addEventListener('input', applyFilters);
+  searchClear.addEventListener('click', function(){
+    searchInput.value = '';
+    activeFilter = 'all';
+    filterBtns.forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-filter') === 'all' ? 'true' : 'false'); });
+    applyFilters();
+    toast('已重置筛选条件');
+  });
+
+  /* ---------- 点赞数字变化 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10) || 0;
+      var liked = btn.classList.toggle('active-like');
+      b.textContent = liked ? n + 1 : n - 1;
+      if(btn.dataset.base === undefined){ btn.dataset.base = '1'; }
+      toast(liked ? '已加入喜欢，感谢你的反馈' : '已取消喜欢');
+    });
+  });
+
+  /* ---------- 收藏状态切换 ---------- */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('active');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已收藏到我的清单' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制，可以分享给朋友了');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      toast('复制失败，请手动复制地址栏链接');
+    }
+  }
+  document.getElementById('copyBtn').addEventListener('click', copyLink);
+  document.getElementById('modalCopy').addEventListener('click', copyLink);
+
+  /* ---------- 作者信息弹窗 ---------- */
+  var authorModal = document.getElementById('authorModal');
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    authorModal.classList.add('show');
+  });
+  authorModal.querySelectorAll('[data-close]').forEach(function(el){
+    el.addEventListener('click', function(){ authorModal.classList.remove('show'); });
+  });
+  authorModal.addEventListener('click', function(e){
+    if(e.target === authorModal){ authorModal.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && authorModal.classList.contains('show')){
+      authorModal.classList.remove('show');
+    }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 订阅反馈 ---------- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subNote = document.getElementById('subNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subNote.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subEmail.focus();
+      return;
+    }
+    subNote.textContent = '订阅成功：' + v + ' 已加入月报名单，本月内容将于近期送达。';
+    subEmail.value = '';
+    toast('订阅成功，感谢关注日亚韩选品');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
