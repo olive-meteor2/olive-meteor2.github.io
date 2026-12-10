@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>乌鸦果冻星空九一二区_乌鸦果冻星空九一二区官网_乌鸦果冻星空九一二区品牌介绍</title>
+<meta name="description" content="乌鸦果冻星空九一二区品牌官方网站，介绍乌鸦果冻星空九一二区的产品系列、创作理念与社区故事，呈现夜间灵感生活的独特体验。">
+<meta name="keywords" content="乌鸦果冻星空九一二区,乌鸦果冻,星空九一二区,乌鸦果冻品牌">
+<meta name="author" content="乌鸦果冻星空九一二区">
+<meta property="og:title" content="乌鸦果冻星空九一二区_官方网站">
+<meta property="og:description" content="乌鸦果冻星空九一二区品牌官方网站，呈现夜间灵感生活的独特体验。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --ink:#1b1f3a;
+    --ink-2:#2a2f52;
+    --night:#141a33;
+    --violet:#6c5ce7;
+    --violet-2:#8b7cf6;
+    --cyan:#4ecdc4;
+    --gold:#f7c948;
+    --paper:#f4f5fb;
+    --paper-2:#e9ebf7;
+    --muted:#5b6180;
+    --line:#d5d9ec;
+    --radius:18px;
+    --shadow:0 18px 44px rgba(27,31,58,.14);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  ul{list-style:none}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:.22em;
+    color:var(--violet);text-transform:uppercase;font-weight:700;
+    padding:6px 14px;border:1px solid rgba(108,92,231,.35);
+    border-radius:999px;background:rgba(108,92,231,.07);margin-bottom:16px;
+  }
+  h1,h2,h3,h4{line-height:1.35;font-weight:800;letter-spacing:.01em}
+  h1{font-size:clamp(1.9rem,4.4vw,3.2rem)}
+  h2{font-size:clamp(1.4rem,2.8vw,2.15rem);margin-bottom:14px}
+  h3{font-size:clamp(1.05rem,1.7vw,1.3rem);margin-bottom:8px}
+  p{color:var(--muted)}
+  section{padding:clamp(52px,7vw,96px) 0}
+  .sec-head{max-width:760px;margin-bottom:clamp(26px,4vw,46px)}
+  .sec-head p{font-size:1.02rem}
+
+  /* ===== Header ===== */
+  header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(244,245,251,.88);
+    backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:70px}
+  .logo{
+    display:flex;align-items:center;gap:10px;font-weight:900;
+    font-size:clamp(.95rem,1.6vw,1.1rem);letter-spacing:.03em;color:var(--night);
+    white-space:nowrap;
+  }
+  .logo .dot{
+    width:30px;height:30px;border-radius:50%;flex:0 0 auto;
+    background:radial-gradient(circle at 32% 30%,var(--gold) 0 16%,var(--violet) 46%,var(--night) 100%);
+    box-shadow:0 0 0 3px rgba(108,92,231,.18),0 6px 16px rgba(27,31,58,.28);
+  }
+  .nav-links{display:flex;align-items:center;gap:26px}
+  .nav-links a{
+    font-size:.94rem;font-weight:600;color:var(--ink-2);position:relative;padding:6px 0;
+    transition:color .2s;
+  }
+  .nav-links a::after{
+    content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--violet);
+    transition:width .25s ease;
+  }
+  .nav-links a:hover,.nav-links a:focus-visible{color:var(--violet)}
+  .nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%}
+  .nav-cta{
+    background:var(--night);color:#fff!important;padding:10px 20px!important;border-radius:999px;
+    font-size:.9rem;font-weight:700;transition:transform .2s,background .2s;
+  }
+  .nav-cta:hover{background:var(--violet);transform:translateY(-2px)}
+  .nav-cta::after{display:none!important}
+  .burger{
+    display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;
+    background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+  }
+  .burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+  /* ===== Hero ===== */
+  .hero{
+    position:relative;overflow:hidden;color:#eef0ff;
+    background:
+      radial-gradient(1100px 520px at 12% -10%,rgba(108,92,231,.55),transparent 62%),
+      radial-gradient(900px 480px at 92% 8%,rgba(78,205,196,.28),transparent 60%),
+      linear-gradient(160deg,#151a34 0%,#1b2144 52%,#242a56 100%);
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:
+      radial-gradient(1.6px 1.6px at 18% 24%,#fff,transparent),
+      radial-gradient(1.4px 1.4px at 42% 62%,#f7c948,transparent),
+      radial-gradient(1.8px 1.8px at 68% 18%,#fff,transparent),
+      radial-gradient(1.3px 1.3px at 84% 54%,#4ecdc4,transparent),
+      radial-gradient(1.5px 1.5px at 30% 82%,#fff,transparent),
+      radial-gradient(1.4px 1.4px at 74% 86%,#c3b9ff,transparent);
+    opacity:.75;
+  }
+  .hero .wrap{position:relative;z-index:2;padding-top:clamp(56px,9vw,104px);padding-bottom:clamp(56px,9vw,110px)}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,64px);align-items:center}
+  .hero h1{color:#fff;margin-bottom:18px}
+  .hero h1 em{
+    font-style:normal;
+    background:linear-gradient(92deg,var(--gold),var(--cyan) 60%,var(--violet-2));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero p.lead{color:#c8cdf0;font-size:clamp(1rem,1.5vw,1.14rem);max-width:40ch}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:999px;
+    font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+    transition:transform .2s ease,box-shadow .2s ease,background .2s;
+    font-family:inherit;
+  }
+  .btn-primary{background:linear-gradient(100deg,var(--violet),var(--violet-2));color:#fff;box-shadow:0 12px 28px rgba(108,92,231,.4)}
+  .btn-primary:hover{transform:translateY(-3px);box-shadow:0 18px 34px rgba(108,92,231,.5)}
+  .btn-ghost{background:rgba(255,255,255,.08);color:#eef0ff;border-color:rgba(255,255,255,.28)}
+  .btn-ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-3px)}
+  .hero-visual{position:relative}
+  .hero-visual img{
+    border-radius:26px;box-shadow:0 30px 70px rgba(0,0,0,.45);
+    border:1px solid rgba(255,255,255,.16);
+  }
+  .hero-badge{
+    position:absolute;left:-14px;bottom:-18px;background:rgba(20,26,51,.82);
+    border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(8px);
+    border-radius:16px;padding:12px 18px;font-size:.82rem;color:#dfe3ff;
+    box-shadow:0 14px 34px rgba(0,0,0,.35);
+  }
+  .hero-badge strong{display:block;color:var(--gold);font-size:1.05rem}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:clamp(18px,4vw,44px);margin-top:clamp(32px,5vw,52px);position:relative;z-index:2}
+  .hero-stats div strong{display:block;font-size:clamp(1.3rem,2.4vw,1.75rem);color:#fff;font-weight:900}
+  .hero-stats div span{font-size:.82rem;color:#a7aee0;letter-spacing:.08em}
+
+  /* ===== About ===== */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4.5vw,58px);align-items:center}
+  .about-media{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .about-media img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
+  .about-media:hover img{transform:scale(1.05)}
+  .about-points{display:grid;gap:16px;margin-top:24px}
+  .point{
+    display:flex;gap:14px;padding:16px 18px;background:#fff;border:1px solid var(--line);
+    border-radius:14px;transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .point:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(27,31,58,.1);border-color:rgba(108,92,231,.45)}
+  .point .ico{
+    flex:0 0 40px;height:40px;border-radius:12px;display:grid;place-items:center;
+    background:linear-gradient(140deg,rgba(108,92,231,.16),rgba(78,205,196,.18));
+    font-size:1.15rem;
+  }
+  .point h4{font-size:1rem;margin-bottom:2px;color:var(--ink)}
+  .point p{font-size:.9rem;line-height:1.6}
+
+  /* ===== Products ===== */
+  .products{background:linear-gradient(180deg,var(--paper) 0%,var(--paper-2) 100%)}
+  .filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:clamp(22px,3.4vw,34px)}
+  .chip{
+    padding:9px 20px;border-radius:999px;border:1px solid var(--line);background:#fff;
+    font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;font-family:inherit;
+    transition:.2s;
+  }
+  .chip:hover{border-color:var(--violet);color:var(--violet)}
+  .chip.active{background:var(--night);color:#fff;border-color:var(--night);box-shadow:0 8px 20px rgba(27,31,58,.25)}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2.6vw,28px)}
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .26s ease,box-shadow .26s ease,border-color .26s;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:0 22px 46px rgba(27,31,58,.14);border-color:rgba(108,92,231,.4)}
+  .card figure{overflow:hidden}
+  .card img{aspect-ratio:16/11;object-fit:cover;transition:transform .55s ease}
+  .card:hover img{transform:scale(1.06)}
+  .card-body{padding:20px 20px 22px;display:flex;flex-direction:column;flex:1}
+  .card-tag{
+    font-size:.72rem;font-weight:800;letter-spacing:.12em;color:var(--violet);
+    margin-bottom:8px;text-transform:uppercase;
+  }
+  .card-body h3{font-size:1.08rem}
+  .card-body p{font-size:.9rem;margin-top:6px;flex:1}
+  .card-meta{
+    display:flex;align-items:center;justify-content:space-between;margin-top:16px;
+    padding-top:14px;border-top:1px dashed var(--line);font-size:.82rem;color:var(--muted);
+  }
+  .like-btn{
+    display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);
+    background:#fff;border-radius:999px;padding:6px 13px;font-size:.8rem;cursor:pointer;
+    color:var(--muted);font-family:inherit;font-weight:600;transition:.2s;
+  }
+  .like-btn:hover{border-color:var(--violet);color:var(--violet)}
+  .like-btn.liked{background:rgba(108,92,231,.12);border-color:var(--violet);color:var(--violet)}
+  .like-btn.liked .heart{transform:scale(1.2)}
+  .heart{display:inline-block;transition:transform .25s}
+  .empty-filter{
+    display:none;padding:44px 20px;text-align:center;color:var(--muted);
+    background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:.95rem;
+  }
+  .empty-filter.show{display:block}
+
+  /* ===== Timeline ===== */
+  .timeline-wrap{position:relative;padding-left:clamp(20px,4vw,34px)}
+  .timeline-wrap::before{
+    content:"";position:absolute;left:6px;top:8px;bottom:8px;width:2px;
+    background:linear-gradient(180deg,var(--violet),var(--cyan),transparent);
+    border-radius:2px;
+  }
+  .tl-item{position:relative;padding:0 0 30px 26px}
+  .tl-item::before{
+    content:"";position:absolute;left:-2px;top:8px;width:16px;height:16px;border-radius:50%;
+    background:#fff;border:3px solid var(--violet);box-shadow:0 0 0 4px rgba(108,92,231,.14);
+  }
+  .tl-item time{font-size:.78rem;font-weight:800;letter-spacing:.14em;color:var(--violet)}
+  .tl-item h3{margin:4px 0 6px;font-size:1.08rem}
+  .tl-item p{font-size:.93rem;max-width:62ch}
+
+  /* ===== Story / quote ===== */
+  .story{background:var(--night);color:#e9ecff;position:relative;overflow:hidden}
+  .story::after{
+    content:"";position:absolute;width:520px;height:520px;border-radius:50%;
+    right:-160px;top:-180px;background:radial-gradient(circle,rgba(108,92,231,.42),transparent 66%);
+  }
+  .story .wrap{position:relative;z-index:2}
+  .story h2{color:#fff}
+  .story p{color:#b7bde8}
+  .quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.6vw,26px);margin-top:clamp(26px,4vw,44px)}
+  .quote-card{
+    background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.14);
+    border-radius:var(--radius);padding:24px 22px;transition:.26s;
+  }
+  .quote-card:hover{transform:translateY(-5px);background:rgba(255,255,255,.09);border-color:rgba(247,201,72,.44)}
+  .quote-card .mark{font-size:1.8rem;color:var(--gold);line-height:1}
+  .quote-card p{color:#d3d8f7;font-size:.94rem;margin-top:8px}
+  .quote-card cite{display:block;margin-top:14px;font-style:normal;font-size:.8rem;color:#8f97cf;letter-spacing:.06em}
+
+  /* ===== FAQ ===== */
+  .faq-list{display:grid;gap:12px;max-width:900px}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .2s,box-shadow .2s}
+  .faq-item.open{border-color:rgba(108,92,231,.5);box-shadow:0 12px 28px rgba(27,31,58,.08)}
+  .faq-q{
+    width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding:18px 20px;background:none;border:0;cursor:pointer;font-family:inherit;
+    font-size:.98rem;font-weight:700;color:var(--ink);text-align:left;
+  }
+  .faq-q:hover{color:var(--violet)}
+  .faq-q .plus{
+    flex:0 0 26px;height:26px;border-radius:50%;display:grid;place-items:center;
+    background:var(--paper-2);color:var(--violet);font-weight:900;transition:transform .25s,background .25s;
+  }
+  .faq-item.open .plus{transform:rotate(45deg);background:var(--violet);color:#fff}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .34s ease}
+  .faq-a p{padding:0 20px 20px;font-size:.92rem}
+
+  /* ===== Contact / CTA ===== */
+  .cta{background:linear-gradient(120deg,#f0f1fb,#e5e8f8);}
+  .cta-box{
+    display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,52px);
+    background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(24px,4vw,48px);
+    box-shadow:var(--shadow);align-items:center;
+  }
+  .field{margin-bottom:14px}
+  .field label{display:block;font-size:.84rem;font-weight:700;color:var(--ink-2);margin-bottom:6px}
+  .field input,.field textarea{
+    width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;
+    font-family:inherit;font-size:.92rem;color:var(--ink);background:var(--paper);
+    transition:border-color .2s,box-shadow .2s;resize:vertical;
+  }
+  .field input:focus,.field textarea:focus{
+    outline:none;border-color:var(--violet);box-shadow:0 0 0 4px rgba(108,92,231,.14);background:#fff;
+  }
+  .form-note{font-size:.78rem;color:var(--muted);margin-top:10px}
+  .toast{
+    position:fixed;left:50%;bottom:30px;transform:translate(-50%,24px);z-index:200;
+    background:var(--night);color:#fff;padding:12px 22px;border-radius:999px;
+    font-size:.88rem;font-weight:600;box-shadow:0 14px 34px rgba(0,0,0,.3);
+    opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* ===== Footer ===== */
+  footer{background:#0f1428;color:#a9b0da;padding:clamp(44px,6vw,72px) 0 26px}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(22px,4vw,44px)}
+  footer h4{color:#fff;font-size:.94rem;margin-bottom:14px;letter-spacing:.05em}
+  footer p{color:#8a92c4;font-size:.87rem}
+  footer li{margin-bottom:8px;font-size:.87rem}
+  footer a{color:#a9b0da;transition:color .2s}
+  footer a:hover{color:var(--gold)}
+  .foot-bottom{
+    margin-top:clamp(30px,4vw,48px);padding-top:20px;border-top:1px solid rgba(255,255,255,.1);
+    display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.8rem;color:#7a82b4;
+  }
+  .foot-logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:900;margin-bottom:12px;font-size:1rem}
+  .foot-logo .dot{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 32% 30%,var(--gold) 0 16%,var(--violet) 46%,#0f1428 100%)}
+
+  /* ===== Back to top ===== */
+  #toTop{
+    position:fixed;right:20px;bottom:24px;z-index:120;width:48px;height:48px;border-radius:50%;
+    border:0;background:var(--night);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 12px 30px rgba(27,31,58,.35);opacity:0;pointer-events:none;
+    transition:opacity .28s,transform .28s,background .2s;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+  #toTop:hover{background:var(--violet);transform:translateY(-3px)}
+
+  /* ===== Responsive ===== */
+  @media (max-width:1024px){
+    .cards{grid-template-columns:repeat(2,1fr)}
+    .hero-grid{grid-template-columns:1fr;gap:40px}
+    .hero-visual{max-width:560px}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .quote-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .burger{display:flex}
+    .nav-links{
+      position:absolute;top:70px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;
+      background:rgba(244,245,251,.98);border-bottom:1px solid var(--line);
+      padding:0 20px;max-height:0;overflow:hidden;transition:max-height .34s ease,padding .34s ease;
+    }
+    .nav-links.open{max-height:420px;padding:10px 20px 20px}
+    .nav-links a{padding:13px 0;border-bottom:1px solid var(--line);font-size:.96rem}
+    .nav-links a::after{display:none}
+    .nav-cta{margin-top:12px;text-align:center;border-bottom:0!important}
+    .about-grid{grid-template-columns:1fr}
+    .cards{grid-template-columns:1fr}
+    .quote-grid{grid-template-columns:1fr}
+    .cta-box{grid-template-columns:1fr}
+    .hero-badge{left:0;bottom:-14px}
+    .foot-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:420px){
+    .hero-actions .btn{width:100%;justify-content:center}
+    .hero-stats{gap:18px 26px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"乌鸦果冻星空九一二区",
+  "alternateName":"乌鸦果冻",
+  "description":"乌鸦果冻星空九一二区是聚焦夜间灵感生活的果冻风味品牌，以深蓝星空视觉与多层次口感为核心特色。",
+  "slogan":"把夜晚的灵感，装进一颗果冻",
+  "foundingDate":"2019",
+  "url":"https://www.wuyaguodong912.example",
+  "areaServed":"CN",
+  "sameAs":["https://www.wuyaguodong912.example/community"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>乌鸦果冻星空九一二区</a>
+      <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">品牌故事</a>
+        <a href="#products">风味系列</a>
+        <a href="#journey">九一二区纪事</a>
+        <a href="#voices">星夜回声</a>
+        <a href="#faq">常见问答</a>
+        <a href="#contact" class="nav-cta">加入星夜社区</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">NIGHT · JELLY · 912</span>
+          <h1 id="heroTitle">乌鸦果冻星空九一二区<br><em>把夜晚的灵感，装进一颗果冻</em></h1>
+          <p class="lead">乌鸦果冻星空九一二区以深蓝夜空为视觉起点，用层次分明的胶质口感记录城市入夜之后的安静时刻。每一款风味都对应一段夜色，每一次入口都像抬头看见星星。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#products">浏览风味系列</a>
+            <a class="btn btn-ghost" href="#journey">了解九一二区</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="乌鸦果冻星空九一二区品牌视觉中的深蓝星空夜色" width="900" height="600" loading="eager">
+          <div class="hero-badge"><strong>九一二区</strong>星空风味实验室</div>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div><strong>7</strong><span>款星空风味</span></div>
+        <div><strong>912</strong><span>夜色灵感编号</span></div>
+        <div><strong>36</strong><span>座城市夜访</span></div>
+        <div><strong>4.9</strong><span>社区口碑评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=900&q=70" alt="乌鸦果冻星空九一二区夜色灵感中的星轨与深蓝天空" width="900" height="675" loading="lazy">
+        </div>
+        <div>
+          <span class="eyebrow">BRAND STORY</span>
+          <h2 id="aboutTitle">乌鸦果冻星空九一二区，从一场夜行开始</h2>
+          <p>乌鸦果冻星空九一二区的名字来自一次深夜的城市漫游。那晚的天空颜色被记录下来，成为品牌最早的一张色卡；而“九一二区”则被用来标记所有适合独自思考的夜间坐标。我们相信，夜晚不是白天的余数，而是另一种完整的时间。</p>
+          <p>围绕这个想法，乌鸦果冻星空九一二区把风味、质地与视觉统一在深蓝与星光之间：外层清爽，内层浓稠，像夜色从浅到深缓缓铺开。品牌不追求喧闹的甜，而是强调回甘与余韵，让一颗果冻成为一段可被记住的夜晚。</p>
+          <div class="about-points">
+            <div class="point">
+              <div class="ico" aria-hidden="true">🌌</div>
+              <div><h4>星空配色体系</h4><p>以深蓝、紫罗兰与暖金构成品牌主色，所有包装与视觉物料保持统一识别。</p></div>
+            </div>
+            <div class="point">
+              <div class="ico" aria-hidden="true">🍮</div>
+              <div><h4>分层胶质工艺</h4><p>外层与内芯采用不同凝固度，形成先清后浓的口感节奏，避免单薄甜腻。</p></div>
+            </div>
+            <div class="point">
+              <div class="ico" aria-hidden="true">🕘</div>
+              <div><h4>九一二区夜访计划</h4><p>持续走访城市夜间场所，收集真实夜色样本，转化为风味与内容灵感。</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="products" aria-labelledby="productsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FLAVOR SERIES</span>
+        <h2 id="productsTitle">乌鸦果冻星空九一二区风味系列</h2>
+        <p>七款风味对应七种夜晚。点击标签可筛选你想了解的系列，每条记录都标注了灵感来源与口感结构。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="风味系列筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="night">深空系</button>
+        <button class="chip" data-filter="city">城市系</button>
+        <button class="chip" data-filter="season">季节限定</button>
+      </div>
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="night">
+          <figure><img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=700&q=70" alt="乌鸦果冻星空九一二区深空系蓝莓星光风味" width="700" height="480" loading="lazy"></figure>
+          <div class="card-body">
+            <div class="card-tag">深空系</div>
+            <h3>蓝莓星光</h3>
+            <p>以蓝莓与黑加仑打底，外层清透、内芯浓郁，入口像夜空中最亮的一颗星。</p>
+            <div class="card-meta">
+              <span>编号 912-01</span>
+              <button class="like-btn" data-like><span class="heart">♡</span><span class="num">128</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="night">
+          <figure><img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=700&q=70" alt="乌鸦果冻星空九一二区深空系紫罗兰果冻风味" width="700" height="480" loading="lazy"></figure>
+          <div class="card-body">
+            <div class="card-tag">深空系</div>
+            <h3>紫罗兰余晖</h3>
+            <p>淡淡花香与乳感内芯交错，收尾干净，属于适合独处的安静风味。</p>
+            <div class="card-meta">
+              <span>编号 912-02</span>
+              <button class="like-btn" data-like><span class="heart">♡</span><span class="num">96</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="city">
+          <figure><img src="https://images.unsplash.com/photo-1444723121867-7a241cacace9?auto=format&fit=crop&w=700&q=70" alt="乌鸦果冻星空九一二区城市系深夜街灯风味" width="700" height="480" loading="lazy"></figure>
+          <div class="card-body">
+            <div class="card-tag">城市系</div>
+            <h3>街灯柠檬</h3>
+            <p>柠檬皮油与薄荷的清爽组合，模拟午夜街口的风，酸度明亮不刺口。</p>
+            <div class="card-meta">
+              <span>编号 912-03</span>
+              <button class="like-btn" data-like><span class="heart">♡</span><span class="num">154</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="city">
+          <figure><img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="乌鸦果冻星空九一二区城市系雨夜咖啡风味" width="700" height="480" loading="lazy"></figure>
+          <div class="card-body">
+            <div class="card-tag">城市系</div>
+            <h3>雨夜冷萃</h3>
+            <p>冷萃咖啡液与焦糖内芯叠合，微苦带来回甘，适合加班后的一段缓冲时间。</p>
+            <div class="card-meta">
+              <span>编号 912-04</span>
+              <button class="like-btn" data-like><span class="heart">♡</span><span class="num">87</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="season">
+          <figure><img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=700&q=70" alt="乌鸦果冻星空九一二区季节限定海盐月光风味" width="700" height="480" loading="lazy"></figure>
+          <div class="card-body">
+            <div class="card-tag">季节限定</div>
+            <h3>海盐月光</h3>
+            <p>海盐与椰乳形成柔和的咸甜平衡，是夏季九一二区夜访中出现最多的味道。</p>
+            <div class="card-meta">
+              <span>编号 912-05</span>
+              <button class="like-btn" data-like><span class="heart">♡</span><span class="num">203</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="season">
+          <figure><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="乌鸦果冻星空九一二区季节限定桂花夜雾风味" width="700" height="480" loading="lazy"></figure>
+          <div class="card-body">
+            <div class="card-tag">季节限定</div>
+            <h3>桂花夜雾</h3>
+            <p>秋夜专属，桂花香气轻轻浮在表面，内芯温润，适合与热茶同食。</p>
+            <div class="card-meta">
+              <span>编号 912-06</span>
+              <button class="like-btn" data-like><span class="heart">♡</span><span class="num">119</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-filter" id="emptyFilter">当前筛选暂无风味记录，可切换其他系列查看乌鸦果冻星空九一二区的完整风味图谱。</div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="journey" aria-labelledby="journeyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">912 DISTRICT</span>
+        <h2 id="journeyTitle">九一二区纪事：夜色被记录的过程</h2>
+        <p>乌鸦果冻星空九一二区的每一次风味更新，都来自一次真实的夜间走访。以下是这条线索上的几个关键节点。</p>
+      </div>
+      <div class="timeline-wrap">
+        <div class="tl-item">
+          <time>2019 · 秋</time>
+          <h3>第一张夜色色卡</h3>
+          <p>团队在午夜记录天空从靛青到深蓝的过渡，确定了乌鸦果冻星空九一二区的主视觉基调，并据此完成首款风味原型。</p>
+        </div>
+        <div class="tl-item">
+          <time>2021 · 夏</time>
+          <h3>九一二区夜访计划启动</h3>
+          <p>走访城市夜间书店、天台与末班车站，收集气味与光线样本。乌鸦果冻星空九一二区的“城市系”由此成型，街灯柠檬成为首个代表风味。</p>
+        </div>
+        <div class="tl-item">
+          <time>2023 · 冬</time>
+          <h3>分层胶质工艺定型</h3>
+          <p>经过多轮结构测试，确定外层清爽、内层浓稠的双层方案，使乌鸦果冻星空九一二区的口感在保持轻盈的同时具备足够余韵。</p>
+        </div>
+        <div class="tl-item">
+          <time>2025 · 春</time>
+          <h3>星夜社区开放</h3>
+          <p>面向夜行爱好者开放内容社区，收录夜色照片、风味笔记与城市夜访路线，乌鸦果冻星空九一二区由此从产品走向共同记录。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026 · 冬</time>
+          <h3>第七款风味筹备中</h3>
+          <p>以冬日清晨与深夜交界的光线为灵感，新风味进入最终测试阶段，预计在九一二区年度夜访发布活动中亮相。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section id="voices" class="story" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">NIGHT ECHOES</span>
+        <h2 id="voicesTitle">星夜回声：来自九一二区的记录</h2>
+        <p>这些文字来自乌鸦果冻星空九一二区社区成员的夜色笔记。它们不是广告语，而是真实夜晚留下的回声。</p>
+      </div>
+      <div class="quote-grid">
+        <blockquote class="quote-card">
+          <div class="mark" aria-hidden="true">“</div>
+          <p>加班到凌晨，拆开一颗蓝莓星光，忽然觉得整座城市都安静了下来。乌鸦果冻星空九一二区的味道很克制，不会抢走夜色。</p>
+          <cite>—— 夜行记录 0427 · 杭州</cite>
+        </blockquote>
+        <blockquote class="quote-card">
+          <div class="mark" aria-hidden="true">“</div>
+          <p>我把九一二区当成一个时间坐标。每天晚上九点十二分，留一颗果冻给自己，是很容易坚持的小仪式。</p>
+          <cite>—— 夜行记录 0563 · 成都</cite>
+        </blockquote>
+        <blockquote class="quote-card">
+          <div class="mark" aria-hidden="true">“</div>
+          <p>最喜欢海盐月光，咸甜之间的分寸拿捏得好。包装上的深蓝色在灯下会泛一点紫，和名字里的星空很贴合。</p>
+          <cite>—— 夜行记录 0618 · 厦门</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于乌鸦果冻星空九一二区的常见问答</h2>
+        <p>点击问题展开答案，了解品牌命名、风味结构与社区参与方式。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“九一二区”具体指什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>九一二区是乌鸦果冻星空九一二区用来标记夜间灵感坐标的概念，不是行政区划。它代表那些适合安静思考、观察城市与天空的时刻，也是品牌内容与风味命名的共同来源。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">乌鸦果冻的口感为什么是分层的？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>外层负责清爽与香气释放，内芯负责浓度与余韵。乌鸦果冻星空九一二区通过控制不同层的凝固度，让入口到收尾形成节奏，避免单一甜感带来的疲劳。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">风味系列会持续更新吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。乌鸦果冻星空九一二区以夜访计划为线索，每季度根据夜色样本与社区反馈调整风味图谱，季节限定款通常在对应季节短期出现。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与星夜社区？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可在页面底部的社区入口留下联系方式，说明你的夜行记录方向。乌鸦果冻星空九一二区会定期整理投稿，并在年度夜访活动中展示部分夜色笔记。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">乌鸦果冻星空九一二区适合什么场景？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>适合夜间阅读、加班缓冲、朋友小聚与独处时刻。因为风味偏克制，它更适合慢慢吃，而不是快速消耗。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="cta" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <span class="eyebrow">JOIN THE NIGHT</span>
+          <h2 id="contactTitle">加入乌鸦果冻星空九一二区星夜社区</h2>
+          <p>留下你的联系方式与夜色记录方向，我们会把最新的风味图谱、九一二区夜访路线与社区活动发给你。你的每一条记录，都可能成为下一次风味的灵感。</p>
+          <p class="form-note">提交即表示同意接收乌鸦果冻星空九一二区的社区信息，可随时退出。</p>
+        </div>
+        <form id="joinForm" novalidate>
+          <div class="field">
+            <label for="name">称呼</label>
+            <input id="name" name="name" type="text" placeholder="怎么称呼你" autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="email">邮箱</label>
+            <input id="email" name="email" type="email" placeholder="用于接收夜访信息" autocomplete="email">
+          </div>
+          <div class="field">
+            <label for="note">你的夜色记录方向</label>
+            <textarea id="note" name="note" rows="3" placeholder="例如：城市天台、末班车、深夜书店……"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">提交并加入</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="dot" aria-hidden="true"></span>乌鸦果冻星空九一二区</div>
+        <p>以深蓝夜空为起点，记录城市入夜之后的安静时刻。乌鸦果冻星空九一二区，把夜晚的灵感装进一颗果冻。</p>
+      </div>
+      <div>
+        <h4>品牌</h4>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#journey">九一二区纪事</a></li>
+          <li><a href="#voices">星夜回声</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>风味</h4>
+        <ul>
+          <li><a href="#products">深空系</a></li>
+          <li><a href="#products">城市系</a></li>
+          <li><a href="#products">季节限定</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">星夜社区</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 乌鸦果冻星空九一二区 · 保留所有权利</span>
+      <span>夜色坐标 912 · 星空风味实验室</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Mobile nav ---------- */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Filter ---------- */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var emptyFilter = document.getElementById('emptyFilter');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyFilter.classList.toggle('show', visible === 0);
+    });
+  });
+
+  /* ---------- Like ---------- */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var heart = btn.querySelector('.heart');
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      numEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      heart.textContent = liked ? '♥' : '♡';
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已收藏这款星空风味' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ ---------- */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- Form ---------- */
+  var form = document.getElementById('joinForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email');
+    var val = email.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      email.focus();
+      showToast('请填写有效的邮箱地址');
+      return;
+    }
+    form.reset();
+    showToast('已加入乌鸦果冻星空九一二区星夜社区');
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 460){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
